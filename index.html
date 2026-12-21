@@ -17,6 +17,24 @@
     <script type="module">
       import Webamp from "https://unpkg.com/webamp@^2";
       const webamp = new Webamp({});
+              initialTracks: [
+          {
+            metaData: {
+              artist: "sadness",
+              title: "i want to be with you",
+            },
+            url: "./muzyczka/i want to be with you.mp3",
+          },
+          {
+            metaData: {
+              artist: "Yung Lean",
+              title: "Visions Of U",
+            },
+            url: "./muzyczka/Yung Lean - Visions Of U (Prod. by Whitearmor).mp3",
+          },
+        ],
+      });
+
 
       // Returns a promise indicating when it's done loading.
       webamp.renderWhenReady(document.getElementById("app"));
