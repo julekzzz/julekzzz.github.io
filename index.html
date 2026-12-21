@@ -17,6 +17,23 @@
     <script type="module">
       import Webamp from "https://unpkg.com/webamp@^2";
       const webamp = new Webamp({
+              availableSkins: [
+                {
+                  url: "./muzyczka/Homer_Simpson_Goes_3D.wsz",
+                  name: "homer droped his donut",
+                },
+                {
+                  url: "./muzyczka/Jackie_Chan_skin.wsz",
+                  name: "hinczyk smieszny",
+                },
+                {
+                  url: "./muzyczka/pussy.wsz",
+                  name: "pussy",
+                },
+              ],
+              initialSkin: {
+                  url: "./muzyczka/Homer_Simpson_Goes_3D",
+              },
               initialTracks: [
           {
             metaData: {
