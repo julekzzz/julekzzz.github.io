@@ -11,6 +11,14 @@
   <h2> dziwki to </h2>
   <h3> KURWY </h3>
   <h6> eeeeeelo </h6>
+
+  <label for="skin-select">Skórka:</label>
+  <select id="skin-select">
+    <option value="./muzyczka/Homer_Simpson_Goes_3D.wsz" selected>homer droped his donut</option>
+    <option value="./muzyczka/Jackie_Chan_skin.wsz">hinczyk smieszny</option>
+    <option value="./muzyczka/pussy.wsz">pussy</option>
+  </select>
+  
     <div id="app" style="height: 100vh">
       <!-- Webamp will attempt to center itself within this div -->
     </div>
@@ -55,6 +63,11 @@
 
       // Returns a promise indicating when it's done loading.
       webamp.renderWhenReady(document.getElementById("app"));
+      
+      const skinSelect = document.getElementById("skin-select");
+    skinSelect.addEventListener("change", () => {
+      webamp.setSkinFromUrl(skinSelect.value);
+    });
     </script>
 </html>
 </body>
